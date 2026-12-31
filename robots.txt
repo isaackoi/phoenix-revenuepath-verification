@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://isaackoi.github.io/phoenix-revenuepath-verification/sitemap.xml
